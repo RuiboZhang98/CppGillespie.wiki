@@ -44,3 +44,10 @@ Check this [tutorial](https://docs.github.com/en/get-started/writing-on-github/g
 6. current projects
 - reference
 7. past presentations
+8. tutorial of drawing scientific plots
+- bio render
+9. Code
+- tutorial of running simulations
+10. servers
+- department server
+- university server
