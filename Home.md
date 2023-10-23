@@ -28,3 +28,19 @@ Each repository has a place where people can write documentations about it.
 ## Writing and formatting on GitHub
 
 Check this [tutorial](https://docs.github.com/en/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github) for writing Markdown on GitHub.
+
+## Ideas
+
+1. Travel Grants
+2. Conferences
+- talks
+3. Membership of academic societies.
+- smb travel grant 
+4. Course related stuff
+- textbooks
+- useful course
+- lecture notes
+5. published papers
+6. current projects
+- reference
+7. past presentations
