@@ -5,8 +5,7 @@ This tutorial is adapted from this [GitHub documentation](https://git-scm.com/do
 
 ##### Table of Contents  
 [Headers](#headers)  
-[Emphasis](#emphasis)  
-...snip...    
+[Emphasis](#emphasis)    
 <a name="headers"/>
 
 ## Git and GitHub
