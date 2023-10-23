@@ -10,6 +10,14 @@ Basic features of Git:
 - operates locally
 - enables many different workflows
 
+Branching is the key concept in Git. 
+
+That means, if you want to try something new or experiment, you create a new branch! Branching gives you an environment where you can make changes without affecting the main branch.
+
+When your new branch is ready, it can be reviewed, discussed, and merged with the main branch when ready.
+
+When you make a new branch, you will (almost always) want to make it from the master branch.
+
 For more information, please refer to Nathan Lee's great [GitHub tutorial](https://github.com/nathanlee543/GitTutorial/tree/master).
 
 ## GitHub Wiki 
