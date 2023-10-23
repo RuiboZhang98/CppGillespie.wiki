@@ -3,6 +3,12 @@ Welcome to the CppGillespie wiki!
 # Cancer group meeting - wiki tutorial
 This tutorial is adapted from this [GitHub documentation](https://git-scm.com/docs/gittutorial).
 
+##### Table of Contents  
+[Headers](#headers)  
+[Emphasis](#emphasis)  
+...snip...    
+<a name="headers"/>
+
 ## Git and GitHub
 Basic features of Git:
 - version control software
